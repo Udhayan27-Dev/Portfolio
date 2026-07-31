@@ -50,6 +50,16 @@ export function DramaticHero({ bootComplete = true }: { bootComplete?: boolean }
           <motion.p variants={fadeUp} className="text-lg md:text-xl text-warm-white/80 max-w-2xl leading-relaxed mb-12 font-mono border-l-2 border-accent-secondary pl-6 py-2 bg-gradient-to-r from-accent-secondary/10 to-transparent">
             Hi, I'm Udhayan. I am a passionate Rustacean. I learn by building — crafting bare-metal systems in Rust, from the ground up.
           </motion.p>
+          
+          <motion.div variants={fadeUp} className="flex gap-4">
+            <a 
+              href="/Udhayan_resume.docx" 
+              download="Udhayan_resume.docx"
+              className="inline-flex items-center justify-center px-8 py-4 bg-accent-primary text-warm-white font-mono font-bold tracking-widest uppercase text-sm hover:bg-accent-primary/90 transition-colors shadow-[0_0_20px_rgba(206,66,43,0.4)]"
+            >
+              Download Resume
+            </a>
+          </motion.div>
         </motion.div>
       </div>
 
