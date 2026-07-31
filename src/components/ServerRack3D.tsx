@@ -42,23 +42,10 @@ function BlinkingLED({ position, color = "lime", blinkRate = 0.5 }: { position: 
 }
 
 function ServerBlade({ category, position, index }: { category: SkillCategory, position: [number, number, number], index: number }) {
-  const meshRef = useRef<THREE.Mesh>(null);
-  const [hovered, setHovered] = useState(false);
-  
-  useFrame((state, delta) => {
-    if (meshRef.current) {
-      // Rack rests slightly out so it's always visible, and slides further on hover
-      const targetZ = hovered ? 0.4 : 0.15;
-      meshRef.current.position.z = THREE.MathUtils.damp(meshRef.current.position.z, targetZ, 4, delta);
-    }
-  });
-
   return (
     <group position={position}>
       <mesh 
-        ref={meshRef}
-        onPointerOver={() => setHovered(true)}
-        onPointerOut={() => setHovered(false)}
+        position={[0, 0, 0.4]}
         castShadow
         receiveShadow
       >
